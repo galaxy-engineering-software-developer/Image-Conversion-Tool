@@ -1,0 +1,46 @@
+ライセンス表記 / Third-Party Notices
+====================================
+
+本ソフト「画像変換ソフト」は、以下のオープンソースソフトウェアを
+利用して構築・実行されています。各コンポーネントの著作権とライセンスは
+それぞれの権利者に帰属します。
+
+
+1. Pillow (Python Imaging Library フォーク)
+   Copyright (c) 2010 by Jeffrey A. Clark and contributors
+   Copyright (c) 1995-2011 by Fredrik Lundh / Secret Labs AB (PIL)
+   License: HPND (Historical Permission Notice and Disclaimer)
+   https://pillow.readthedocs.io/en/stable/about.html#license
+
+
+2. tkinterdnd2 および TkDND ライブラリ
+   tkinterdnd2
+     Copyright (c) Philippe Gagnon and contributors
+     License: MIT License
+   TkDND (同梱の Tcl/Tk 拡張)
+     Copyright (c) Georgios Petasis and contributors
+     License: BSD-style license
+
+
+3. Python / Tkinter
+   Python
+     Copyright (c) Python Software Foundation
+     License: PSF License Agreement
+     https://docs.python.org/3/license.html
+   Tcl/Tk (Tkinter が利用)
+     Copyright (c) Regents of the University of California,
+     Sun Microsystems, Inc., and other contributors
+     License: Tcl/Tk License (BSD-style)
+     https://www.tcl-lang.org/software/tcltk/license.html
+
+
+4. PyInstaller (exe のビルドに使用)
+   Copyright (c) PyInstaller development team
+   License: GPL 2.0 or later with a special exception that permits
+   distributing the packaged executable (bootloader) without the
+   resulting program becoming subject to the GPL.
+   https://pyinstaller.org/en/stable/license.html
+
+
+本ソフト本体 (image_converter.py / convert_core.py) のコードは、
+上記各ライセンスの条件のもとで自由に利用・再配布できます。
